@@ -1,0 +1,19 @@
+{
+  "id": "morz.go-study",
+  "name": "Go Study Board",
+  "nameI18n": { "zh": "围棋研究台" },
+  "version": "0.1.0",
+  "description": "Interactive Go (weiqi/baduk) study board: replay SGF records, solve tsumego with an answer-tree problem mode, VW partial views, embed board code blocks in notes, and look up Chinese Go terminology offline.",
+  "descriptionI18n": { "zh": "交互式围棋研究台：复盘 SGF 棋谱与变化分支、做题模式（命中答案树判对错）、VW 局部视图、笔记内嵌棋盘代码块，并内置离线中文围棋术语速查。" },
+  "category": "visualization",
+  "author": "asbg-bxzz",
+  "sdk": 1,
+  "minAppVersion": "0.4.0",
+  "permissions": ["vault:read", "vault:write", "views", "settings", "workspace"],
+  "styles": "styles.css",
+  "icon": "icon.svg",
+  "homepage": "https://github.com/asbg-bxzz/morz-go-study",
+  "changelog": {
+    "0.1.0": "首个版本：.sgf 棋谱视图（复盘/变化/编辑/标记）、做题模式（命中答案树判对错）、VW 局部视图、```sgf 与 ```weiqi 棋盘代码块（导出防剧透）、中文围棋术语速查面板。"
+  }
+}
